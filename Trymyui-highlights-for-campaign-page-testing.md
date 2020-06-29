@@ -15,7 +15,7 @@ Frank is unsure of which date he has to file this year’s income taxes. When do
 
 **Start page:** Previous Task end page
 
-**Correct answer:**  June 1, 2020
+**Start page:** Changes to taxes and benefits (landing page)
 
 1. April 30, 2020
 1. **June 1, 2020**
@@ -25,7 +25,7 @@ Frank is unsure of which date he has to file this year’s income taxes. When do
 ## Task 3
 Krista is a single mother of two children. She received her Canada Child Benefit payment on April 15, 2020. How much is she eligible to receive in May?
 
-**Start page:** Previous Task end page
+**Start page:** Changes to taxes and benefits (landing page)
 
 **Correct answer:** The same amount as she received in April plus an additional $600
 
@@ -38,7 +38,7 @@ Krista is a single mother of two children. She received her Canada Child Benefit
 ## Task 4
 James recently applied for the CERB. He has some more questions about the program that he can’t find answers to online. What number should he call?
 
-**Start page:** Previous Task end page
+**Start page:** Changes to taxes and benefits (landing page)
 
 **Correct answer:** 1-833-966-2099
  
@@ -50,7 +50,7 @@ James recently applied for the CERB. He has some more questions about the progra
 ## Task 5
 Jessica would like more information about the Coronavirus pandemic sent directly to her. Can you find this information?
 
-**Start page:** Previous Task end page
+**Start page:** Changes to taxes and benefits (landing page)
 
 **Correct answer:**  Sign up to get email updates on COVID-19 from the Government of Canada
  
