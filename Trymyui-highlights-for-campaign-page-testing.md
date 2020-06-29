@@ -5,7 +5,7 @@ Sarah stopped working on March 30, 2020 because of the pandemic. Find a program 
 
 **Correct answer:** CERB 
 
-**1. Sarah should look into the Canada Emergency Response Benefit**
+1. **Sarah should look into the Canada Emergency Response Benefit**
 1. Sarah should look into the Canada Emergency Wage Subsidy
 1. Sarah should look into the Canada Emergency Student Benefit
 1. I couldn’t find the answer
@@ -31,7 +31,7 @@ Krista is a single mother of two children. She received her Canada Child Benefit
 
 1. She will get $300 per child
 1. She will get the same amount as she received in April
-**1. She will get the same amount as she received in April plus an additional $600**
+1. **She will get the same amount as she received in April plus an additional $600**
 1. She will get the same amount as she received in April plus an additional $300
 1. I couldn’t find the answer
 
@@ -42,7 +42,7 @@ James recently applied for the CERB. He has some more questions about the progra
 
 **Correct answer:** 1-833-966-2099
  
-**1. 1-833-966-2099**
+1. **1-833-966-2099**
 1. 1-800-959-8281
 1. 1-866-274-6627
 1. I couldn’t find the answer
